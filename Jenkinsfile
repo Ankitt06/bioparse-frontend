@@ -15,6 +15,7 @@ pipeline {
         stage('Install & Build React + MUI Bundle') {
             steps {
                 sh '''
+                    export PATH="/opt/homebrew/bin:$PATH"
                     npm ci
                     npm run build
                 '''
